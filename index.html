@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nordic Analytical Consulting - Daily Schedule</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f5f7fa;
+            margin: 40px;
+        }
+        .document {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            padding: 40px;
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+        }
+        .logo h1 {
+            margin: 0;
+            font-size: 28px;
+            font-weight: 600;
+            color: #1a2634;
+            letter-spacing: 1px;
+        }
+        .logo h1 span {
+            font-weight: 300;
+            color: #3a6ea5;
+        }
+        .logo p {
+            margin: 5px 0 0;
+            color: #4a5568;
+            font-size: 14px;
+        }
+        .title {
+            text-align: right;
+        }
+        .title h2 {
+            margin: 0;
+            color: #2d3748;
+            font-weight: 400;
+            font-size: 22px;
+        }
+        .title h3 {
+            margin: 5px 0;
+            color: #3a6ea5;
+            font-weight: 500;
+        }
+        .date {
+            text-align: right;
+            font-size: 18px;
+            font-weight: 500;
+            color: #1a2634;
+            background: #edf2f7;
+            display: inline-block;
+            padding: 8px 20px;
+            border-radius: 30px;
+            margin-top: 10px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            font-size: 14px;
+        }
+        th {
+            background: #1e2b39;
+            color: white;
+            font-weight: 600;
+            padding: 12px 8px;
+            text-align: left;
+            border-right: 1px solid #2d4a6e;
+        }
+        th:last-child {
+            border-right: none;
+        }
+        td {
+            padding: 10px 8px;
+            border-bottom: 1px solid #e2e8f0;
+            vertical-align: top;
+        }
+        tr:hover {
+            background: #f8fafc;
+        }
+        .analyst-1 { background-color: #f0f9ff; }  /* Elena */
+        .analyst-2 { background-color: #fef6e6; }  /* Michael */
+        .analyst-3 { background-color: #e6f7f0; }  /* Lucas */
+        .analyst-4 { background-color: #f3e8ff; }  /* Anna */
+        .notes {
+            background: #f8fafc;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 5px solid #3a6ea5;
+            margin-top: 30px;
+            font-size: 14px;
+        }
+        .footer {
+            margin-top: 30px;
+            color: #718096;
+            font-size: 13px;
+            border-top: 1px dashed #cbd5e0;
+            padding-top: 20px;
+            display: flex;
+            justify-content: space-between;
+        }
+        .badge {
+            background: #1e2b39;
+            color: white;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+<div class="document">
+    <div class="header">
+        <div class="logo">
+            <h1>NORDIC <span>ANALYTICAL</span></h1>
+            <p>CONSULTING GROUP</p>
+            <p style="font-size:12px; color:#718096;">Corporate Client Consultation Department</p>
+        </div>
+        <div class="title">
+            <h2>Business Consulting & Strategic Analysis Services</h2>
+            <h3>Amsterdam • Berlin • Stockholm • Vienna</h3>
+            <div class="date">Official Daily Consultation Schedule — 13 March 2026</div>
+        </div>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Time</th>
+                <th>Client Name</th>
+                <th>Consultation Type</th>
+                <th>Assigned Analyst</th>
+                <th>Key Discussion Points</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- 08:00 -->
+            <tr class="analyst-1">
+                <td>08:00</td>
+                <td>Andersson Erik</td>
+                <td>Initial Strategic Analysis</td>
+                <td>Dr. Elena Smirnova</td>
+                <td>Review current business goals, SWOT analysis, identification of key challenges</td>
+            </tr>
+            <tr class="analyst-2">
+                <td>08:20</td>
+                <td>Bauer Stefan</td>
+                <td>Business Performance Review</td>
+                <td>Michael Turner</td>
+                <td>Analyse KPIs, operational bottlenecks, suggest performance improvements</td>
+            </tr>
+            <tr class="analyst-3">
+                <td>08:40</td>
+                <td>Christensen Mia</td>
+                <td>Corporate Data Diagnostics</td>
+                <td>Lucas Weber</td>
+                <td>Data quality assessment, data governance framework, integration recommendations</td>
+            </tr>
+            <tr class="analyst-4">
+                <td>09:00</td>
+                <td>Dupont Philippe</td>
+                <td>Market Situation Analysis</td>
+                <td>Anna Keller</td>
+                <td>Competitor landscape, market trends, positioning strategy</td>
+            </tr>
+            <tr class="analyst-1">
+                <td>09:20</td>
+                <td>Eriksson Emma</td>
+                <td>Business Model Evaluation</td>
+                <td>Dr. Elena Smirnova</td>
+                <td>Evaluate revenue streams, cost structure, propose business model innovations</td>
+            </tr>
+            <tr class="analyst-2">
+                <td>09:40</td>
+                <td>Fischer Lukas</td>
+                <td>Strategic Planning Consultation</td>
+                <td>Michael Turner</td>
+                <td>Define long‑term objectives, roadmap creation, resource allocation</td>
+            </tr>
+            <tr class="analyst-3">
+                <td>10:00</td>
+                <td>Gonzalez Maria</td>
+                <td>Operational Risk Review</td>
+                <td>Lucas Weber</td>
+                <td>Identify operational risks, risk mitigation measures, compliance check</td>
+            </tr>
+            <tr class="analyst-4">
+                <td>10:20</td>
+                <td>Hoffmann Klaus</td>
+                <td>Financial Structure Analysis</td>
+                <td>Anna Keller</td>
+                <td>Analyse capital structure, debt/equity mix, financing options</td>
+            </tr>
+            <tr class="analyst-1">
+                <td>10:40</td>
+                <td>Ivanova Natalia</td>
+                <td>Corporate Data Review</td>
+                <td>Dr. Elena Smirnova</td>
+                <td>Audit existing data reports, data accuracy, reporting automation</td>
+            </tr>
+            <tr class="analyst-2">
+                <td>11:00</td>
+                <td>Johansson Lena</td>
+                <td>Strategic Advisory Session</td>
+                <td>Michael Turner</td>
+                <td>High‑level strategy advice, market entry scenarios, merger/acquisition screening</td>
+            </tr>
+            <tr class="analyst-3">
+                <td>11:20</td>
+                <td>Karlsson Oskar</td>
+                <td>Market Insight Consultation</td>
+                <td>Lucas Weber</td>
+                <td>Consumer behaviour insights, emerging market opportunities, competitive intelligence</td>
+            </tr>
+            <tr class="analyst-4">
+                <td>11:40</td>
+                <td>Laurent Chloé</td>
+                <td>Performance Data Evaluation</td>
+                <td>Anna Keller</td>
+                <td>Evaluate performance metrics, variance analysis, recommend corrective actions</td>
+            </tr>
+            <tr class="analyst-1">
+                <td>12:00</td>
+                <td>Møller Henrik</td>
+                <td>Corporate Development Analysis</td>
+                <td>Dr. Elena Smirnova</td>
+                <td>Assess growth initiatives, partnership potential, internal capability gaps</td>
+            </tr>
+            <tr class="analyst-2">
+                <td>12:20</td>
+                <td>Nielsen Freja</td>
+                <td>Business Strategy Diagnostics</td>
+                <td>Michael Turner</td>
+                <td>Diagnostic of current strategy, alignment with vision, strategic pivots</td>
+            </tr>
+            <tr class="analyst-3">
+                <td>12:40</td>
+                <td>Olsen Bjørn</td>
+                <td>Operational Analytics Review</td>
+                <td>Lucas Weber</td>
+                <td>Review operational data, process mining, efficiency improvement suggestions</td>
+            </tr>
+            <tr class="analyst-4">
+                <td>13:00</td>
+                <td>Papadopoulos Giorgos</td>
+                <td>Business Intelligence Session</td>
+                <td>Anna Keller</td>
+                <td>BI tool assessment, dashboard design, data‑driven decision framework</td>
+            </tr>
+            <tr class="analyst-1">
+                <td>13:20</td>
+                <td>Quinn Patrick</td>
+                <td>Strategic Growth Consultation</td>
+                <td>Dr. Elena Smirnova</td>
+                <td>Growth opportunities, scaling strategies, investment priorities</td>
+            </tr>
+            <tr class="analyst-2">
+                <td>13:40</td>
+                <td>Rossi Francesco</td>
+                <td>Market Position Analysis</td>
+                <td>Michael Turner</td>
+                <td>Competitive positioning, brand perception, market share analysis</td>
+            </tr>
+            <tr class="analyst-3">
+                <td>14:00</td>
+                <td>Schmidt Lena</td>
+                <td>Corporate Risk Assessment</td>
+                <td>Lucas Weber</td>
+                <td>Enterprise risk register, risk appetite, mitigation strategies</td>
+            </tr>
+            <tr class="analyst-4">
+                <td>14:20</td>
+                <td>Thomsen Mads</td>
+                <td>Analytical Advisory Session</td>
+                <td>Anna Keller</td>
+                <td>Ad‑hoc analytics support, modelling, scenario analysis</td>
+            </tr>
+            <tr class="analyst-1">
+                <td>14:40</td>
+                <td>Ulyanov Dmitry</td>
+                <td>Strategic Diagnostics</td>
+                <td>Dr. Elena Smirnova</td>
+                <td>Deep‑dive into strategic issues, root cause analysis, options evaluation</td>
+            </tr>
+            <tr class="analyst-2">
+                <td>15:00</td>
+                <td>Varga István</td>
+                <td>Corporate Strategy Review</td>
+                <td>Michael Turner</td>
+                <td>Review current strategy execution, realignment recommendations</td>
+            </tr>
+            <tr class="analyst-3">
+                <td>15:20</td>
+                <td>Wallin Sofia</td>
+                <td>Business Data Analysis</td>
+                <td>Lucas Weber</td>
+                <td>Data mining, predictive modelling, actionable insights</td>
+            </tr>
+            <tr class="analyst-4">
+                <td>15:40</td>
+                <td>Xenakis Alexandros</td>
+                <td>Strategic Insight Session</td>
+                <td>Anna Keller</td>
+                <td>Forward‑looking insights, trend analysis, innovation opportunities</td>
+            </tr>
+            <tr class="analyst-1">
+                <td>16:00</td>
+                <td>Yilmaz Aylin</td>
+                <td>Market Research Consultation</td>
+                <td>Dr. Elena Smirnova</td>
+                <td>Market sizing, customer segmentation, research methodology</td>
+            </tr>
+            <tr class="analyst-2">
+                <td>16:20</td>
+                <td>Ziegler Tobias</td>
+                <td>Business Intelligence Review</td>
+                <td>Michael Turner</td>
+                <td>Review BI strategy, tool evaluation, implementation roadmap</td>
+            </tr>
+            <tr class="analyst-3">
+                <td>16:40</td>
+                <td>Andersen Lars</td>
+                <td>Corporate Development Consultation</td>
+                <td>Lucas Weber</td>
+                <td>Evaluate expansion plans, synergy identification, due diligence preparation</td>
+            </tr>
+            <tr class="analyst-4">
+                <td>17:00</td>
+                <td>Fedchenko Vladimir</td>
+                <td>Personal Analytical Consultation</td>
+                <td>Anna Keller</td>
+                <td>One‑on‑one coaching on analytical methods, career development, skill gap analysis</td>
+            </tr>
+            <tr class="analyst-1">
+                <td>17:20</td>
+                <td>Bernard Sylvie</td>
+                <td>Strategic Advisory Session</td>
+                <td>Dr. Elena Smirnova</td>
+                <td>Advisory on strategic partnerships, market entry, innovation management</td>
+            </tr>
+            <tr class="analyst-2">
+                <td>17:40</td>
+                <td>Costa Joao</td>
+                <td>Business Model Evaluation</td>
+                <td>Michael Turner</td>
+                <td>Business model canvas review, value proposition refinement, revenue model innovation</td>
+            </tr>
+            <tr class="analyst-3">
+                <td>18:00</td>
+                <td>Dumitrescu Andrei</td>
+                <td>Corporate Data Diagnostics</td>
+                <td>Lucas Weber</td>
+                <td>Data infrastructure audit, data quality improvement plan</td>
+            </tr>
+            <tr class="analyst-4">
+                <td>18:20</td>
+                <td>Ekholm Ville</td>
+                <td>Market Situation Analysis</td>
+                <td>Anna Keller</td>
+                <td>Market dynamics, competitor moves, strategic response</td>
+            </tr>
+            <tr class="analyst-1">
+                <td>18:40</td>
+                <td>Fontana Giulia</td>
+                <td>Operational Risk Review</td>
+                <td>Dr. Elena Smirnova</td>
+                <td>Risk assessment of new projects, operational controls, contingency planning</td>
+            </tr>
+            <tr class="analyst-2">
+                <td>19:00</td>
+                <td>Gromov Alexei</td>
+                <td>Financial Structure Analysis</td>
+                <td>Michael Turner</td>
+                <td>Capital allocation, financing strategy, valuation support</td>
+            </tr>
+            <tr class="analyst-3">
+                <td>19:20</td>
+                <td>Horvath Zsuzsanna</td>
+                <td>Corporate Data Review</td>
+                <td>Lucas Weber</td>
+                <td>Data governance review, master data management, compliance</td>
+            </tr>
+            <tr class="analyst-4">
+                <td>19:40</td>
+                <td>Ionescu Cristina</td>
+                <td>Strategic Planning Consultation</td>
+                <td>Anna Keller</td>
+                <td>Strategic planning process facilitation, goal setting, KPI definition</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="notes">
+        <h4 style="margin-top:0;">Internal Administrative Notes</h4>
+        <ul style="margin-bottom:0;">
+            <li>All consultations are conducted by certified corporate analysts.</li>
+            <li>Each session duration: <strong>20 minutes</strong> (strict timing).</li>
+            <li>Additional documentation (summary reports, action plans) may be prepared after the analytical review.</li>
+            <li>Follow‑up consultations can be scheduled depending on the outcomes and client needs.</li>
+            <li>All records are stored in the internal corporate CRM system.</li>
+        </ul>
+    </div>
+
+    <div class="footer">
+        <div><span class="badge">CONFIDENTIAL</span> — Internal Use Only</div>
+        <div>Authorized by: Client Relations Administration Department</div>
+        <div>Official Corporate Record • 13 March 2026</div>
+    </div>
+</div>
+</body>
+</html>
